@@ -1,0 +1,9 @@
+../Core/Src/DIO.c:32:8:GetPortAddress	7
+../Core/Src/DIO.c:48:6:ApplyDir	5
+../Core/Src/DIO.c:75:6:SetOutputType	3
+../Core/Src/DIO.c:91:6:SetOutputSpeed	5
+../Core/Src/DIO.c:117:6:SetInputType	5
+../Core/Src/DIO.c:143:7:Dio_ReadChannel	1
+../Core/Src/DIO.c:151:6:Dio_WriteChannel	2
+../Core/Src/DIO.c:167:6:Dio_FlipChannel	2
+../Core/Src/DIO.c:182:6:Port_Init	5
